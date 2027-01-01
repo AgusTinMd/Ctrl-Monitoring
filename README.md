@@ -1,5 +1,8 @@
 # Ctrl Monitor
 
+[![Release](https://github.com/AgusTinMd/Ctrl-Monitoring/actions/workflows/release.yml/badge.svg)](https://github.com/AgusTinMd/Ctrl-Monitoring/actions/workflows/release.yml)
+[![Última versión](https://img.shields.io/github/v/release/AgusTinMd/Ctrl-Monitoring)](https://github.com/AgusTinMd/Ctrl-Monitoring/releases/latest)
+
 **Hardware monitor for Windows · Monitor de hardware para Windows**
 
 <p align="center"><b>Home / Inicio</b> · CPU, GPU, motherboard and disks at a glance · CPU, GPU, placa y discos de un vistazo</p>
